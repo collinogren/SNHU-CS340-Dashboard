@@ -1,0 +1,9 @@
+# CS 340 Dashboard
+The first step I always take in creating code that is maintainable, readable, and adaptable is by ensuring that code is self documenting. Code should rarely truly need commenting if it is written cleaning and with proper naming.<br>
+Next, adhering to safe programming practices such as avoiding null, input validation, exhaustive code branch handling, safe error handling and more reduces the number of bugs and improve long term maintainability.<br>
+Finally, ahead of time planning and static analysis at all phases of development help to avoid finding issues later on in development that originated from an earlier stage.<br>
+The CRUD module is very generalized, all necessary parameters are passed through the constructor and function arguments. Other models could be created and used with ease in just about any other usecase.<br>
+As a professional software engineer, I approach problems systematically. At work and in school I am presented with a list of requirements and I adhere to what needs to be done and ask questions where clarification is needed.<br>
+A series of steps always takes place, understanding the assignment, planning the solution, implementing the solution, and testing the solution. My approach to this assignment was no different than any other.
+Computer scientists create solutions to real problems both practical and abstract. Many, such as those in software engineering, focus on implementing functionality and supporting existing functionality in thoughtful, architected ways that remain extensible and flexible.<br>
+This project created software that is portable, flexible, and efficient. This could allow Grazioso Salvare not only to complete their current goals, but expand to create new products based on the same backend technologies that exist now for much cheaper than reimplementing it again.
